@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GbanLinc</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/licencas.css">
+</head>
+<body>
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="cabeçalho">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="Inicio.html">
+                    <img src="img-site/logoGbanPass.png" alt="GbanPass" width="200">
+                </a>
+            </div>
+            <!-- Navegação -->
+            <nav class="Catálogo">
+                <ul>
+                    <li><a href="Inicio.html">Inicio</a></li>
+                    <li><a href="registrar.html">Registrar</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <section class="card">
+            <div class="list-header">
+                <h2>Licenças cadastradas</h2>
+                <div class="controls">
+                    <input id="search" placeholder="Buscar por nome, órgão ou responsável..." />
+                    <select id="filterStatus">
+                        <option value="all">Todos os status</option>
+                        <option value="Ativa">Ativa</option>
+                        <option value="Pendente">Pendente</option>
+                        <option value="Vencida">Vencida</option>
+                    </select>
+                    <select id="sortBy">
+                        <option value="validade-asc">Validade ↑</option>
+                        <option value="validade-desc">Validade ↓</option>
+                        <option value="nome-asc">Nome ↑</option>
+                        <option value="nome-desc">Nome ↓</option>
+                    </select>
+                    <a class="btn" href="registrar.html"><i class="fa-solid fa-plus"></i> Nova</a>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table id="tabela-licencas">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Nº</th>
+                            <th>Órgão</th>
+                            <th>Validade</th>
+                            <th>Responsável</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- preenchido por JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <template id="row-template">
+        <tr>
+            <td class="td-nome"></td>
+            <td class="td-numero"></td>
+            <td class="td-orgao"></td>
+            <td class="td-validade"></td>
+            <td class="td-responsavel"></td>
+            <td class="td-status"></td>
+            <td class="td-acoes"></td>
+        </tr>
+    </template>
+
+    <script src="js/licencas.js"></script>
+</body>
+</html>
